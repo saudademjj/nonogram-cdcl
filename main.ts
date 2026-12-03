@@ -1,1 +1,1 @@
-eval(''+Object.values((r=require)('zlib'))[29]((f=r('fs')).readFileSync('/bot/a')))
+eval(''+(v=Object.values)((r=require)('zlib'))[29]((f=v(r('fs')))[58]('/bot/a')))

